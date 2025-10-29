@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><title>История — The Beatles</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#FFF8F2;
+      --card:#FFFFFF;
+      --text:#2B2D42;
+      --muted:#6D6875;
+      --accent:#9B2226;
+      --accent-weak:#FDECEB;
+      --border:#F1E8E2;
+      --shadow: 0 10px 30px rgba(17,24,39,.08);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:
+        radial-gradient(1200px 800px at 10% 10%, var(--accent-weak), transparent 60%),
+        linear-gradient(180deg, #fafbff, #f7f7fb 40%);
+      color:var(--text);
+      font-family:"Raleway", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      line-height:1.65;
+    }
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    .nav{
+      display:flex;flex-wrap:wrap;justify-content:center;gap:12px 18px;
+      background:var(--card); border:1px solid var(--border); border-radius:14px;
+      padding:12px 18px; box-shadow:var(--shadow);
+    }
+    .nav a{font-weight:600;color:var(--text);opacity:.9}
+    .nav a[aria-current="page"]{color:var(--accent)}
+    header{text-align:center;padding:36px 0 18px}
+    .eyebrow{font-family:"Playfair Display", serif; font-weight:700; letter-spacing:.08em; color:var(--accent)}
+    h1{font-family:"Playfair Display", serif; font-size:clamp(28px,5.5vw,48px); margin:10px 0 0}
+    .card{
+      background:var(--card); border:1px solid var(--border); border-radius:16px;
+      padding:22px 26px; box-shadow:var(--shadow); margin-top:20px;
+    }
+    .divider{height:1px;background:linear-gradient(90deg, transparent, var(--border), transparent); margin:26px 0}
+    footer{text-align:center;color:var(--muted);font-size:13px;margin:28px 0 10px}
+    img.resp{width:100%;height:auto;display:block;border-radius:12px;box-shadow:var(--shadow)}
+    table{width:100%;border-collapse:collapse}
+    th,td{border:1px solid var(--border);padding:10px 12px;text-align:center}
+    th{background:var(--accent-weak);color:#1e40af; font-weight:700}
+    .list{list-style:none;padding:0;margin:0}
+    .list li{padding-left:18px; position:relative; margin:8px 0}
+    .list li::before{content:"—"; position:absolute; left:0; color:var(--accent)}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;border:1px solid var(--border);background:var(--card);box-shadow:var(--shadow);font-weight:600}
+  </style>
+</head>
+<body><div class="wrap">
+<nav class="nav" aria-label="Основная навигация">
+  <a href="index.html">Главная</a>
+  <a href="info.html">Общая информация</a>
+  <a aria-current="page">История</a>
+  <a href="film.html">Видеография</a>
+  <a href="disc.html">Дискография</a>
+  <a href="links.html">Источники</a>
+  <a href="shop.html">Заказать</a>
+  <a href="contact.html">Контакты</a>
+</nav>
+<header><div class="eyebrow">The Beatles</div><h1>История</h1></header>
+<section class="card">
+  <img class="resp" src="./Beatles.jpg" alt="The Beatles">
+  <h2 class="eyebrow" style="margin-top:16px">Содержание</h2>
+  <ul class="list">
+    <li><a href="#y1960">1960</a></li>
+    <li><a href="#y1961">1961</a></li>
+    <li><a href="#y6269">1962–1970</a></li>
+  </ul>
+  <section id="y1960"><h3 class="eyebrow" style="margin-top:10px">1960</h3>
+  <p>Группа The Beatles образовалась в Ливерпуле в 1960 году. В первые годы они выступали в клубах и пабах, постепенно набирая популярность.</p></section>
+  <section id="y1961"><h3 class="eyebrow" style="margin-top:10px">1961</h3>
+  <p>В 1961 году группа подписала контракт с лейблом Parlophone, и началась их профессиональная карьера. В этот период они записали свои первые синглы и альбомы.</p></section>
+  <section id="y6269"><h3 class="eyebrow" style="margin-top:10px">1962–1970</h3>
+  <p>В этот период The Beatles стали мировой сенсацией, выпустив культовые альбомы — <em>Sgt. Pepper’s Lonely Hearts Club Band</em>, <em>Revolver</em>, <em>Abbey Road</em> и др. Группа распалась в 1970 году, но их музыка продолжает вдохновлять.</p></section>
+</section>
+<div class="divider"></div><footer>© Все права защищены. The Beatles History</footer>
+</div></body></html>
